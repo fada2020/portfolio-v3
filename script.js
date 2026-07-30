@@ -68,7 +68,7 @@ pdfButton.addEventListener("click", async () => {
         await html2pdf()
             .set({
                 margin: 0,
-                filename: "Lee_Hyeokju_Portfolio.pdf",
+                filename: "backend-engineering-portfolio.pdf",
                 image: { type: "jpeg", quality: 0.96 },
                 html2canvas: { scale: 1.5, useCORS: true },
                 jsPDF: { unit: "mm", format: "a4", orientation: "portrait" },
