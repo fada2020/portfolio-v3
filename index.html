@@ -1,482 +1,425 @@
 <!DOCTYPE html>
-<html lang="ko" class="dark">
+<html lang="ko">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>이효주 - Java Full Stack Developer Portfolio</title>
-    <meta name="description" content="6년차 자바 풀스택 개발자 이효주의 포트폴리오입니다. Spring Boot, Java, AWS, Flutter 전문.">
-
-    <!-- Fonts -->
+    <title>이혁주 | Backend-focused Software Engineer</title>
+    <meta name="description"
+        content="백엔드를 중심으로 웹과 클라우드 운영까지 다루는 소프트웨어 엔지니어 이혁주의 포트폴리오입니다.">
+    <meta name="theme-color" content="#f4f7f3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <div class="fixed-background"></div>
+    <header class="site-header">
+        <a class="brand" href="#top" aria-label="이혁주 포트폴리오 홈">
+            <span class="brand-mark">HJ</span>
+            <span>Lee Hyeokju</span>
+        </a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">HJ<span>.</span>Dev</a>
-            <div class="nav-links">
-                <a href="#about" class="nav-link">About</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#education" class="nav-link">Education</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
-            <div class="nav-controls">
-                <button id="theme-toggle" aria-label="Toggle theme">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <button id="download-pdf" aria-label="Download PDF">
-                    <i class="fas fa-download"></i> PDF
-                </button>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
+        <nav class="desktop-nav" aria-label="주요 메뉴">
+            <a href="#work">Work</a>
+            <a href="#experience">Experience</a>
+            <a href="#stack">Stack</a>
+            <a href="#profile">Profile</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" id="theme-toggle" type="button" aria-label="테마 전환"
+                title="테마 전환">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="메뉴 열기"
+                title="메뉴">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#profile">Profile</a>
     </nav>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <!-- Main Content -->
-    <main id="content-to-pdf">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <span class="greeting">Hello, I'm</span>
-                    <h1 class="name">이혁주 <span class="role-badge">6년차</span></h1>
-                    <h2 class="title">Java Full Stack Developer</h2>
-                    <p class="description">
-                        "더 높고, 넓은 곳으로 도약할 귀사가 가는 길을 함께 하고 싶습니다."<br>
-                        책임감과 성실함을 바탕으로 지속적인 성장을 추구하는 개발자입니다.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Contact Me</a>
-                        <a href="#projects" class="btn btn-secondary">View Projects</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/fada2020" target="_blank" title="GitHub"><i
-                                class="fab fa-github"></i></a>
-                        <a href="https://fada2020.github.io/portfolio" target="_blank" title="Portfolio"><i
-                                class="fas fa-globe"></i></a>
-                        <a href="https://zuzukamoshi.tistory.com/" target="_blank" title="Blog 1"><i
-                                class="fas fa-blog"></i></a>
-                        <a href="https://velog.io/@fada2020" target="_blank" title="Blog 2"><i
-                                class="fab fa-vimeo-v"></i></a>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <div class="code-block-wrapper">
-                        <div class="code-header">
-                            <span class="dot red"></span>
-                            <span class="dot yellow"></span>
-                            <span class="dot green"></span>
-                        </div>
-                        <pre class="code-block"><code class="language-java">
-public class Developer {
-    String name = "Lee Hyouk-joo";
-    String role = "Full Stack Engineer";
-    int experience = 6;
-    
-    String[] coreSkills = {
-        "Java", "Spring Boot",
-        "AWS", "JPA", 
-        "PHP", "Flutter"
-    };
-
-    void workPhilosophy() {
-        System.out.println("Responsibility");
-        System.out.println("Continuous Growth");
-        System.out.println("Teamwork");
-    }
-}
-                        </code></pre>
-                    </div>
+    <main id="portfolio">
+        <section class="hero" id="top">
+            <div class="hero-inner">
+                <p class="eyebrow">Backend · Web · Cloud · Observability</p>
+                <h1>
+                    이혁주
+                    <span>Backend-focused<br>Software Engineer</span>
+                </h1>
+                <p class="hero-copy">
+                    백엔드를 중심으로 Next.js 웹 애플리케이션과 AWS 운영 환경까지 다룹니다.
+                    기능을 만드는 데서 멈추지 않고 데이터 정합성, 배포 안정성, 장애 추적 가능성을
+                    함께 설계합니다.
+                </p>
+                <div class="hero-links">
+                    <a class="command-link primary-link" href="#work">
+                        대표 작업 보기
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a class="command-link" href="mailto:leehyeokju1@gmail.com">
+                        이메일
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
                 </div>
             </div>
-            <div class="scroll-down">
-                <i class="fas fa-chevron-down"></i>
-            </div>
-        </section>
 
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">About Me</h2>
-                    <p class="section-subtitle">저를 소개합니다</p>
+            <div class="hero-snapshot" aria-label="핵심 역량 요약">
+                <div>
+                    <strong>7년+</strong>
+                    <span>Software Engineering</span>
                 </div>
-                <div class="about-grid">
-                    <div class="about-card">
-                        <i class="fas fa-user-check"></i>
-                        <h3>책임감과 성실함</h3>
-                        <p>맡은 업무에 대한 책임감을 가지고 끝까지 완수하며, 작은 일이라도 성실하게 수행하여 신뢰를 쌓습니다.</p>
-                    </div>
-                    <div class="about-card">
-                        <i class="fas fa-chart-line"></i>
-                        <h3>지속적인 성장</h3>
-                        <p>급변하는 IT 환경에서 끊임없이 학습하고 새로운 기술과 트렌드를 익혀 개인과 조직의 성장을 도모합니다.</p>
-                    </div>
-                    <div class="about-card">
-                        <i class="fas fa-users"></i>
-                        <h3>팀워크와 협업</h3>
-                        <p>동료들과의 원활한 소통과 협업을 통해 문제를 해결하고 시너지를 만들어내는 것을 중요하게 생각합니다.</p>
-                    </div>
-                    <div class="about-card">
-                        <i class="fas fa-language"></i>
-                        <h3>글로벌 역량</h3>
-                        <p>일본 현지 근무 경험(1년 9개월)과 JLPT 1급 보유로 비즈니스 일본어 회화 및 협업이 가능합니다.</p>
-                    </div>
+                <div>
+                    <strong>Backend First</strong>
+                    <span>Kotlin · Spring Boot · Laravel</span>
+                </div>
+                <div>
+                    <strong>Production Mindset</strong>
+                    <span>AWS · CI/CD · Observability</span>
                 </div>
             </div>
         </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section alt-bg">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Technical Skills</h2>
-                    <p class="section-subtitle">제가 다룰 수 있는 기술들입니다</p>
-                </div>
-
-                <div class="skills-wrapper">
-                    <div class="skill-category">
-                        <h3>Backend</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag filled">Java</span>
-                            <span class="skill-tag filled">Spring Boot</span>
-                            <span class="skill-tag filled">JPA</span>
-                            <span class="skill-tag filled">REST API</span>
-                            <span class="skill-tag">PHP</span>
-                            <span class="skill-tag">Python</span>
-
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Frontend & Mobile</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag filled">JavaScript</span>
-                            <span class="skill-tag filled">Thymeleaf</span>
-                            <span class="skill-tag">HTML/CSS</span>
-                            <span class="skill-tag ">Flutter</span>
-                            <span class="skill-tag">React Native</span>
-                            <span class="skill-tag">Android Studio</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Database</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag filled">MariaDB</span>
-                            <span class="skill-tag filled">MySQL</span>
-                            <span class="skill-tag">Oracle</span>
-                            <span class="skill-tag">PostgreSQL</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>DevOps & Others</h3>
-                        <div class="skill-items">
-                            <span class="skill-tag filled">AWS (EC2/RDS/S3)</span>
-                            <span class="skill-tag filled">GitHub Actions</span>
-                            <span class="skill-tag">CI/CD</span>
-                            <span class="skill-tag">Linux</span>
-                            <span class="skill-tag">Shell Script</span>
-                            <span class="skill-tag">Crawling</span>
-                        </div>
-                    </div>
+        <section class="intro section-shell">
+            <div class="section-index">01 / Approach</div>
+            <div class="intro-content">
+                <h2>운영에서 답을 찾고,<br>다시 발생하지 않게 만듭니다.</h2>
+                <div class="principles">
+                    <article>
+                        <span>01</span>
+                        <h3>Data Integrity</h3>
+                        <p>의료 데이터와 기기 상태가 시간, 트랜잭션, 서비스 경계를 넘어 정확하게 유지되도록 설계합니다.</p>
+                    </article>
+                    <article>
+                        <span>02</span>
+                        <h3>Reliable Delivery</h3>
+                        <p>빌드부터 배포, 헬스체크, 롤백까지 자동화하고 실제 서비스 가용성을 성공 기준으로 삼습니다.</p>
+                    </article>
+                    <article>
+                        <span>03</span>
+                        <h3>Observable Systems</h3>
+                        <p>Metrics, Logs, Traces를 연결해 장애의 증상보다 원인을 빠르게 찾을 수 있는 환경을 만듭니다.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Experience</h2>
-                    <p class="section-subtitle">총 경력 6년</p>
+        <section class="work section-shell" id="work">
+            <div class="section-index">02 / Selected Work</div>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Recent production work</p>
+                    <h2>최근의 문제 해결</h2>
                 </div>
-
-                <div class="timeline">
-                    <!-- Experience 1 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2021.05 - 2025.10</div>
-                        <div class="timeline-content">
-                            <h3>사회평론</h3>
-                            <h4 class="company-role">백엔드 개발자 (4년 6개월)</h4>
-                            <p class="location"><i class="fas fa-map-marker-alt"></i> 서울</p>
-
-                            <ul class="job-highlights">
-                                <li>소규모 팀(3인 이하)에서 다수의 신규 서비스를 0부터 1까지 설계/개발/배포</li>
-                                <li>PHP 레거시 시스템을 Spring Boot(Java) 기반으로 전면 재구축 및 데이터 이관</li>
-                                <li>AWS 기반 배포/운영 환경 구성 및 GitHub Actions CI/CD 자동화 구축</li>
-                                <li>크롤링/데이터 수집/알림 시스템 등 데이터 처리 기반 기능 개발</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience 2 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2019.06 - 2021.02</div>
-                        <div class="timeline-content">
-                            <h3>아시아정보시스템 (일본 파견)</h3>
-                            <h4 class="company-role">백엔드 / 웹 개발자 (1년 9개월)</h4>
-                            <p class="location"><i class="fas fa-map-marker-alt"></i> 일본 도쿄</p>
-
-                            <ul class="job-highlights">
-                                <li>Java/PHP 기반의 웹 서비스 개발 및 유지보수</li>
-                                <li>Android 기반 업무용 앱 개발</li>
-                                <li>테스트 엔지니어로서 단위/통합 테스트 및 서버 이관 테스트 수행</li>
-                                <li>일본어 커뮤니케이션 및 현지 협업</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience 3 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2017.12 - 2018.08</div>
-                        <div class="timeline-content">
-                            <h3>스크린에스피이코리아</h3>
-                            <h4 class="company-role">Field Service Engineer (9개월)</h4>
-                            <p class="location"><i class="fas fa-map-marker-alt"></i> 경기</p>
-                        </div>
-                    </div>
-
-                    <!-- Experience 4 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2017.01 - 2017.12</div>
-                        <div class="timeline-content">
-                            <h3>(주)윈스세미텍</h3>
-                            <h4 class="company-role">TPS 부서 / 사원 (12개월)</h4>
-                            <p class="location"><i class="fas fa-map-marker-alt"></i> 경기</p>
-                        </div>
-                    </div>
-                </div>
+                <p>현재 회사에서 진행한 핵심 작업을 기술적 결과 중심으로 정리했습니다.</p>
             </div>
-        </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section alt-bg">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Key Projects</h2>
-                    <p class="section-subtitle">주요 프로젝트 수행 이력</p>
-                </div>
-
-                <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>퀘스트 신규 서비스 개발</h3>
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="project-tech">
-                            <span>Java</span><span>Spring Boot</span><span>MariaDB</span><span>AWS</span>
-                        </div>
-                        <ul class="project-desc">
-                            <li>Java/MariaDB 기반 신규 서비스 전체 기능 개발</li>
-                            <li>API 설계, DB 스키마 구성, AWS 배포</li>
-                            <li>CI/CD 파이프라인 구축</li>
-                        </ul>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>수퍼버디즈 신규 개발</h3>
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="project-tech">
-                            <span>Spring Boot</span><span>CI/CD</span>
-                        </div>
-                        <ul class="project-desc">
-                            <li>3인 팀 프로젝트 0 to 1 개발</li>
-                            <li>백엔드 전반 개발 및 자동 배포 파이프라인 구축</li>
-                        </ul>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>하이브릭스 PHP → Java 전환</h3>
-                            <span class="project-year">2023</span>
-                        </div>
-                        <div class="project-tech">
-                            <span>Migration</span><span>Java</span><span>Spring Boot</span>
-                        </div>
-                        <ul class="project-desc">
-                            <li>대규모 PHP 레거시 코드를 Spring Boot로 전면 전환</li>
-                            <li>데이터 이관, 구조 개선으로 장애율 감소</li>
-                            <li>유지보수성 향상 및 운영 자동화 적용</li>
-                        </ul>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>도서정보공유 서비스</h3>
-                            <span class="project-year">2022</span>
-                        </div>
-                        <div class="project-tech">
-                            <span>Crawling</span><span>REST API</span><span>Flutter</span>
-                        </div>
-                        <ul class="project-desc">
-                            <li>주요 서점(Yes24, 교보 등) 도서/발주 정보 크롤링 시스템</li>
-                            <li>REST API 개발 및 SMS 알림 기능</li>
-                            <li>Flutter 기반 인증 앱 개발</li>
-                        </ul>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <!-- Project 5 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>통합 로그인 서비스</h3>
-                            <span class="project-year">2022</span>
-                        </div>
-                        <div class="project-tech">
-                            <span>SSO</span><span>Cookie/API</span><span>Flutter WebView</span>
-                        </div>
-                        <ul class="project-desc">
-                            <li>Sticky 구조의 통합 세션 관리 및 리다이렉트 기반 SSO 구현</li>
-                            <li>API와 쿠키를 활용한 서비스 간 인증 연동</li>
-                            <li>Flutter WebView를 통한 모바일 앱 통합 로그인 지원</li>
-                        </ul>
-                    </div>
-
-                    <!-- Project 6 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>전력 이벤트 알림 시스템 (일본)</h3>
-                            <span class="project-year">2020</span>
-                        </div>
-                        <div class="project-tech">
-                            <span>Spring Boot</span><span>PostgreSQL</span><span>Oracle</span>
-                        </div>
-                        <ul class="project-desc">
-                            <li>전력 부족 이벤트 통지 관리 시스템 풀스택 개발</li>
-                            <li>이벤트 목록 관리 프론트/백엔드 전반 구현</li>
-                            <li>이기종 DB(PostgreSQL, Oracle) 데이터 통합 처리</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education & Certifications -->
-        <section id="education" class="section">
-            <div class="container">
-                <div class="grid-2-col">
-                    <div class="col-wrapper">
-                        <h3 class="subsection-title"><i class="fas fa-graduation-cap"></i> Education</h3>
-                        <div class="info-card">
-                            <div class="info-header">
-                                <h4>한국해양대학교</h4>
-                                <span class="date">2009.03 - 2017.02</span>
+            <div class="work-list">
+                <article class="work-item featured">
+                    <div class="work-number">01</div>
+                    <div class="work-body">
+                        <div class="work-title">
+                            <div>
+                                <span class="work-company">큐어스트림 · 2025.11–현재</span>
+                                <h3>디지털 헬스케어 데이터 플랫폼</h3>
                             </div>
-                            <p class="role">전자소재공학과 졸업 (학점 3.26/4.5)</p>
+                            <span class="work-focus">Backend / Data</span>
                         </div>
-                        <div class="info-card">
-                            <div class="info-header">
-                                <h4>공주고등학교</h4>
-                                <span class="date">2006.03 - 2008.02</span>
-                            </div>
-                            <p class="role">이과계열 졸업</p>
+                        <p>
+                            혈당, 인슐린 투여, 탄수화물, 펌프·CGM 상태를 다루는 서비스에서
+                            Kotlin/Spring Boot와 Laravel의 API·스키마 계약을 관리하고,
+                            시간 순서와 트랜잭션 경계를 고려한 데이터 정합성을 개선했습니다.
+                        </p>
+                        <ul>
+                            <li>최신 기기 상태와 원본 이벤트·구조화 이력을 분리해 추적 가능성 확보</li>
+                            <li>오래된 이벤트의 최신 상태 덮어쓰기 방지 및 의료 데이터 동기화 안정화</li>
+                            <li>PostgreSQL 타임존, nullable 계약, 동시성·롤백 문제 분석 및 개선</li>
+                        </ul>
+                        <div class="work-tech">
+                            <span>Kotlin</span><span>Spring Boot</span><span>Laravel</span><span>PostgreSQL</span><span>Redis</span>
                         </div>
                     </div>
+                </article>
 
-                    <div class="col-wrapper">
-                        <h3 class="subsection-title"><i class="fas fa-certificate"></i> Certifications</h3>
-                        <div class="cert-list">
-                            <div class="info-card">
-                                <div class="info-header">
-                                    <h4>정보처리산업기사</h4>
-                                    <span class="date">2019.06</span>
-                                </div>
-                                <p class="issuer">한국산업인력공단</p>
+                <article class="work-item">
+                    <div class="work-number">02</div>
+                    <div class="work-body">
+                        <div class="work-title">
+                            <div>
+                                <span class="work-company">큐어스트림 · Cloud Platform</span>
+                                <h3>AWS 컨테이너 배포 체계 전환</h3>
                             </div>
-                            <div class="info-card">
-                                <div class="info-header">
-                                    <h4>JLPT 1급</h4>
-                                    <span class="date">2019.02</span>
-                                </div>
-                                <p class="issuer">일본어능력시험</p>
-                            </div>
-                            <div class="info-card">
-                                <div class="info-header">
-                                    <h4>1종보통운전면허</h4>
-                                    <span class="date">2008.01</span>
-                                </div>
-                                <p class="issuer">경찰청</p>
-                            </div>
+                            <span class="work-focus">Cloud / Delivery</span>
+                        </div>
+                        <p>
+                            단일 서버 중심 배포를 ECR과 ECS on EC2 기반 Rolling Deployment로 전환하고,
+                            Terraform으로 기존 AWS 인프라를 코드화했습니다.
+                        </p>
+                        <ul>
+                            <li>ARM64 이미지 빌드, ECR 게시, ECS Task Definition 기반 배포 자동화</li>
+                            <li>ALB Target Health와 ECS 안정화를 이용한 배포 검증 및 실패 롤백</li>
+                            <li>ALB, ASG, Launch Template, IAM, S3, Security Group을 Terraform state로 관리</li>
+                        </ul>
+                        <div class="work-tech">
+                            <span>AWS ECS</span><span>ECR</span><span>Terraform</span><span>Jenkins</span><span>GitHub Actions</span>
                         </div>
                     </div>
+                </article>
+
+                <article class="work-item">
+                    <div class="work-number">03</div>
+                    <div class="work-body">
+                        <div class="work-title">
+                            <div>
+                                <span class="work-company">큐어스트림 · Operations</span>
+                                <h3>통합 관측성과 장애 분석 자동화</h3>
+                            </div>
+                            <span class="work-focus">Observability / AI</span>
+                        </div>
+                        <p>
+                            개발·운영 환경의 Metrics, Logs, Traces를 Grafana에서 함께 조회하고,
+                            여러 증거원을 분석해 장애 티켓과 Slack 요약을 생성하는 자동화 도구를 구축했습니다.
+                        </p>
+                        <ul>
+                            <li>Prometheus, Loki, Tempo, OpenTelemetry, CloudWatch 데이터 통합</li>
+                            <li>Sentry, AWS, Jenkins 증거를 읽기 전용으로 수집하고 중복 장애 억제</li>
+                            <li>전체 분석은 GitHub Issues, 운영 요약은 Slack으로 전달</li>
+                        </ul>
+                        <div class="work-tech">
+                            <span>Grafana</span><span>OpenTelemetry</span><span>Loki</span><span>Tempo</span><span>Codex CLI</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-item">
+                    <div class="work-number">04</div>
+                    <div class="work-body">
+                        <div class="work-title">
+                            <div>
+                                <span class="work-company">큐어스트림 · Web</span>
+                                <h3>임상 모니터링 웹 애플리케이션</h3>
+                            </div>
+                            <span class="work-focus">Next.js / Product</span>
+                        </div>
+                        <p>
+                            참여자의 혈당 위험을 빠르게 비교하고 대응할 수 있는 모니터링 화면을
+                            Next.js로 개발했습니다. 실시간 운영 화면의 가독성과 안전한 알림 흐름에 집중했습니다.
+                        </p>
+                        <ul>
+                            <li>공통·개인별 위험 기준과 실시간 혈당 그래프, 데이터 단절 표시</li>
+                            <li>검색·필터, 알림 일시중지, 규칙 변경 이력과 권한 검증</li>
+                            <li>Worker 기반 읽기 전용 수집과 Slack 위험 알림 구성</li>
+                        </ul>
+                        <div class="work-tech">
+                            <span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Slack</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="experience section-shell" id="experience">
+            <div class="section-index">03 / Experience</div>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Career</p>
+                    <h2>경력</h2>
+                </div>
+                <p>백엔드 개발에서 시작해 웹과 클라우드 운영까지 책임 범위를 넓혀왔습니다.</p>
+            </div>
+
+            <div class="career-list">
+                <article class="career-item current">
+                    <time>2025.11 — 현재</time>
+                    <div>
+                        <h3>큐어스트림</h3>
+                        <p class="career-role">Backend-focused Software Engineer</p>
+                        <p>Kotlin/Spring Boot, Laravel, Next.js 기반 헬스케어 플랫폼 개발과 AWS 인프라·배포·관측 환경 운영.</p>
+                    </div>
+                </article>
+                <article class="career-item">
+                    <time>2021.05 — 2025.10</time>
+                    <div>
+                        <h3>사회평론</h3>
+                        <p class="career-role">Backend Developer</p>
+                        <p>소규모 팀에서 신규 서비스를 설계·개발·배포하고 PHP 레거시를 Spring Boot로 전환. AWS와 CI/CD 운영 환경 구축.</p>
+                    </div>
+                </article>
+                <article class="career-item">
+                    <time>2019.06 — 2021.02</time>
+                    <div>
+                        <h3>아시아정보시스템 · 일본 도쿄</h3>
+                        <p class="career-role">Backend / Web Developer</p>
+                        <p>Java·PHP 웹 서비스와 Android 업무 앱 개발, 단위·통합·서버 이관 테스트 및 일본 현지 협업.</p>
+                    </div>
+                </article>
+                <article class="career-item compact">
+                    <time>2017.12 — 2018.08</time>
+                    <div>
+                        <h3>스크린에스피이코리아</h3>
+                        <p class="career-role">Field Service Engineer</p>
+                    </div>
+                </article>
+                <article class="career-item compact">
+                    <time>2017.01 — 2017.12</time>
+                    <div>
+                        <h3>(주)윈스세미텍</h3>
+                        <p class="career-role">TPS Department</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="stack section-shell" id="stack">
+            <div class="section-index">04 / Stack</div>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Tools I use in production</p>
+                    <h2>기술 스택</h2>
+                </div>
+                <p>사용해본 기술보다 실제 문제 해결에 사용한 기술을 먼저 표시했습니다.</p>
+            </div>
+
+            <div class="stack-grid">
+                <article>
+                    <span class="stack-label">Backend</span>
+                    <h3>Kotlin · Java · PHP</h3>
+                    <p>Spring Boot, Laravel, Spring Security, JPA/Hibernate, REST API</p>
+                </article>
+                <article>
+                    <span class="stack-label">Web</span>
+                    <h3>TypeScript · Next.js</h3>
+                    <p>React, Prisma, SSR, 운영 대시보드, 관리자 도구</p>
+                </article>
+                <article>
+                    <span class="stack-label">Data</span>
+                    <h3>PostgreSQL · Redis</h3>
+                    <p>MySQL, MariaDB, Oracle, Elasticsearch, 트랜잭션·인덱스·마이그레이션</p>
+                </article>
+                <article>
+                    <span class="stack-label">Cloud</span>
+                    <h3>AWS · Terraform</h3>
+                    <p>ECS, EC2, ECR, ALB, Auto Scaling, RDS, S3, IAM, SSM</p>
+                </article>
+                <article>
+                    <span class="stack-label">Delivery</span>
+                    <h3>Docker · Jenkins</h3>
+                    <p>GitHub Actions, ARM64 builds, Rolling Deployment, automated rollback</p>
+                </article>
+                <article>
+                    <span class="stack-label">Observability</span>
+                    <h3>Grafana · OpenTelemetry</h3>
+                    <p>Prometheus, Loki, Tempo, CloudWatch, Sentry, Pyroscope</p>
+                </article>
+            </div>
+
+            <figure class="activity-figure">
+                <img src="https://github-readme-activity-graph.vercel.app/graph?username=fada2020&bg_color=ffffff&color=172121&line=197b63&point=d95d39&area=true&hide_border=true"
+                    alt="fada2020 GitHub 활동 그래프" loading="lazy">
+                <figcaption>Public GitHub activity · fada2020</figcaption>
+            </figure>
+        </section>
+
+        <section class="legacy-work section-shell">
+            <div class="section-index">05 / Earlier Work</div>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Selected archive</p>
+                    <h2>이전 주요 프로젝트</h2>
+                </div>
+                <p>현재의 문제 해결 방식에 기반이 된 프로젝트입니다.</p>
+            </div>
+
+            <div class="archive-table">
+                <article>
+                    <span>2025</span>
+                    <h3>신규 서비스 0→1 개발</h3>
+                    <p>Java, Spring Boot, MariaDB 기반 API·스키마 설계와 AWS 배포, CI/CD 구축.</p>
+                </article>
+                <article>
+                    <span>2023</span>
+                    <h3>PHP 레거시 Spring Boot 전환</h3>
+                    <p>데이터 이관과 구조 개선을 포함한 백엔드 재구축 및 운영 자동화.</p>
+                </article>
+                <article>
+                    <span>2022</span>
+                    <h3>도서정보 수집·공유 서비스</h3>
+                    <p>서점 데이터 수집, REST API, SMS 알림과 Flutter 인증 앱 개발.</p>
+                </article>
+                <article>
+                    <span>2022</span>
+                    <h3>통합 로그인 서비스</h3>
+                    <p>서비스 간 쿠키·API 인증 연동과 Flutter WebView 통합 로그인 구현.</p>
+                </article>
+                <article>
+                    <span>2020</span>
+                    <h3>전력 이벤트 알림 시스템</h3>
+                    <p>일본 현지에서 Spring Boot 기반 웹 기능과 PostgreSQL·Oracle 데이터 연동.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="profile section-shell" id="profile">
+            <div class="section-index">06 / Profile</div>
+            <div class="profile-grid">
+                <div>
+                    <p class="eyebrow">Education</p>
+                    <h2>한국해양대학교</h2>
+                    <p>전자소재공학과 · 2009.03–2017.02</p>
+                </div>
+                <div>
+                    <p class="eyebrow">Certifications</p>
+                    <ul class="plain-list">
+                        <li><span>정보처리산업기사</span><time>2019.06</time></li>
+                        <li><span>JLPT 1급</span><time>2019.02</time></li>
+                        <li><span>1종보통운전면허</span><time>2008.01</time></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="eyebrow">Links</p>
+                    <ul class="plain-list links-list">
+                        <li><a href="https://github.com/fada2020" target="_blank" rel="noreferrer">GitHub</a><i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></li>
+                        <li><a href="https://zuzukamoshi.tistory.com/" target="_blank"
+                                rel="noreferrer">Tistory</a><i class="fa-solid fa-arrow-up-right-from-square"></i></li>
+                        <li><a href="https://velog.io/@fada2020" target="_blank" rel="noreferrer">Velog</a><i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section contact-section">
-            <div class="container">
-                <div class="contact-card">
-                    <h2>Get In Touch</h2>
-                    <p>새로운 도전을 함께할 준비가 되어 있습니다. 언제든 연락 주세요.</p>
-
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:leehyeokju1@gmail.com">leehyeokju1@gmail.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-globe"></i>
-                            <a href="https://fada2020.github.io/portfolio"
-                                target="_blank">fada2020.github.io/portfolio</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-github"></i>
-                            <a href="https://github.com/fada2020" target="_blank">github.com/fada2020</a>
-                        </div>
-                    </div>
-
-                    <div class="footer-bottom">
-                        <p>&copy; 2026 Lee Hyouk-joo. All rights reserved.</p>
-                    </div>
-                </div>
+        <section class="contact">
+            <div>
+                <p class="eyebrow">Contact</p>
+                <h2>복잡한 운영 문제를<br>함께 풀어가고 싶습니다.</h2>
+            </div>
+            <div class="contact-actions">
+                <a href="mailto:leehyeokju1@gmail.com">leehyeokju1@gmail.com</a>
+                <button id="download-pdf" type="button">
+                    <i class="fa-solid fa-download"></i>
+                    PDF 저장
+                </button>
             </div>
         </section>
     </main>
 
-    <!-- Scripts -->
+    <footer>
+        <span>© 2026 Lee Hyeokju</span>
+        <a href="#top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+    </footer>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
